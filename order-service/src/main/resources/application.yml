@@ -18,3 +18,8 @@ resilience4j:
     instances:
       userService:
         maxAttempts: 3
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: DEBUG
